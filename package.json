@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-ad-ledger",
+  "version": "1.0.0",
+  "description": "Pure CSV-driven dual-currency (CNY/USD) ad spend & affiliate payout ledger dashboard plugin for Obsidian.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "npm run typecheck && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "ledger",
+    "finance",
+    "affiliate",
+    "google-ads",
+    "csv"
+  ],
+  "author": "current1990",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

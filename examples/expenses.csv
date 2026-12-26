@@ -1,0 +1,6 @@
+id,date,currency,amount,fx_rate,amount_cny,title,tag,vendor,payment_method,note
+exp-20260105-a1b2c3,2026-01-05,CNY,2000.00,,,Google,GoogleAds充值,个人户,支付宝,1月广告充值
+exp-20260110-d4e5f6,2026-01-10,USD,300.00,7.1500,2145.00,Google,GoogleAds充值,易点,Paypal,美金户充值
+exp-20260112-112233,2026-01-12,USD,35.00,7.1450,250.08,Proxy,住宅代理,Iproyal,银行卡,静态代理续费
+exp-20260118-445566,2026-01-18,CNY,-150.00,,,Google,GoogleAds充值,个人户,退款,旧户余额退回
+exp-20260203-778899,2026-02-03,CNY,1500.00,,,Google,GoogleAds充值,星谷云,微信,2月广告充值

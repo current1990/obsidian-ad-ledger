@@ -1,0 +1,4 @@
+id,date,currency,amount,fx_rate,amount_cny,title,network,offer,note
+inc-20260120-aa11bb,2026-01-20,CNY,3850.50,,,PartnerMatic回款,PartnerMatic,,1月结算
+inc-20260125-cc22dd,2026-01-25,CNY,1240.00,,,LinkHaitao回款,LinkHaitao,,1月结算
+inc-20260208-ee33ff,2026-02-08,USD,420.25,7.1300,2996.38,Chirpyest回款,Chirpyest,BrandA,返利打款

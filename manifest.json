@@ -1,0 +1,10 @@
+{
+  "id": "ad-ledger",
+  "name": "Ad Ledger | 广告收支账本",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "纯 CSV 驱动的双币种（CNY/USD）广告开支与联盟回款看板插件：支持环形图、月度收支趋势图、日历视图、一键模板记账与外部 Agent Skill 实时联动。",
+  "author": "current1990",
+  "authorUrl": "https://github.com/current1990",
+  "isDesktopOnly": false
+}
